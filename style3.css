@@ -1,0 +1,186 @@
+body {
+    font-family: "Irish Grover",cursive;
+    margin: 0;
+    background-image:url("https://i.postimg.cc/W4qJPrLq/ec5747351703f8d0be058043adfe8b51-smoother-80-percent.gif");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+   
+}
+
+
+footer p {
+    text-align: center;
+}
+
+header img {
+width: 100px;
+height: auto;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: black;
+}
+
+
+.menu a {
+    color:white;
+    text-decoration:none;
+    margin: 20px;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+.menu p {
+    color: white;
+    
+}
+.logo img {
+    width:50px;
+    height:50px;
+} 
+
+.logo{
+    display: flex;align-items: center;
+    gap: 110px
+}
+.GrowaGarden h1{
+  color: white;
+  
+
+}
+
+.pet:hover {
+    transition: 0.5s;
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgb(33, 33, 33);
+}
+
+.hot-pet:hover {
+    transition: 0.5s;
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgb(33, 33, 33);
+}  
+    
+
+
+
+.NAME{
+    position:relative;
+    width:100%;
+    display:flex;
+    justify-content: center;
+    flex-direction: column;
+   
+}
+
+.GrowaGarden {
+     display:flex;
+    justify-content: center;
+    gap:20px;
+    flex-wrap: wrap;
+    align-items: stretch;
+    max-width:1100px; 
+    margin: 0 auto;
+    padding: 20px 20px 60px;
+}
+.hot-pet .NAME::before{
+    content:"🔥HOT";
+    position: absolute;
+    top:10px;
+    left:10px;
+    background-color: red;
+    color:white;
+    font-size: 20px;
+    padding: 6px;
+    border-radius: 6px;
+    z-index:2;
+    
+    }
+
+ .pet h2,
+.hot-pet h2 {
+    font-size: 16px;
+    margin: 8px 0 4px;
+}
+
+.pet p,
+.hot-pet p {
+    font-size: 14px;
+    margin: 0 0 8px;
+}
+
+.hot-pet .NAME::before {
+    font-size: 14px;   /* badge HOT nhỏ lại */
+    padding: 4px 6px;
+}
+   
+.pet,
+.hot-pet {
+    flex: 0 1 200px;      /* card nhỏ lại: 200px thay vì 320px */
+    max-width: 200px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 16px;
+    position: relative;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.CODE {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: radial-gradient(circle, white, lightblue);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.CODE img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+main h1{
+   color: white;
+   text-align: center;
+   text-shadow: 0 0 20px #b388ff,0 4px 10px black;
+   
+}
+.us, .contact{
+    
+    max-width: 300px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 16px;
+    position: relative;
+    padding: 10px;
+    box-sizing: border-box;
+    
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.us:hover {
+    transition: 0.5s;
+    background-image:url("https://i.pinimg.com/736x/d8/9d/67/d89d67af9a1754ccebdb17d86f709eba.jpg");
+}
+
+.contact:hover {
+     transition: 0.5s;
+ box-shadow: 0 20px 40px rgb(0, 0, 0);
+}
